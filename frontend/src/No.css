@@ -1,0 +1,23 @@
+body, #root {
+  min-height: 100vh;
+}
+
+.journal {
+  background-color: #f5f5dc; /* beige color */
+  border-radius: 15px; /* rounded corners */
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto; /* centers horizontally */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* perfect center */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* optional: adds subtle shadow */
+}
+
+.journal p {
+  font-family: verdana;
+  font-size: 20px;
+  margin: 10px 0;
+  text-align: center;
+}
