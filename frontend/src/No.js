@@ -13,10 +13,11 @@ function No() {
   }, []);
 
   return (
-    <div className='journal'>
-      <p style={{ whiteSpace: 'pre-line' }}>
-        {message}
-      </p>
+    <div className="no-page">
+      <div className="journal">
+        <h1>I don't think we are ready to be friends.</h1>
+        <p>{message}</p>
+      </div>
     </div>
   );
 }
